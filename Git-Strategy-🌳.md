@@ -3,7 +3,7 @@
 
 ----
 ### Milestone 
-
+1주차, 2주차 2개로 진행한다.
 
 ----
 ### Branch 
@@ -12,10 +12,10 @@ ex. <br>
 Issue번호: `#1`<br>
 Branch명: `team19/1`<br>
 
-
 ----
 ### Pull Request
-
+이슈에 따른 브랜치를 따가지고 그 기능이 완성이 됐을 때
+예) 메인 브랜치에 PR을 날려서 머지를 시킨 후 Resolve #1
 
 -----
 ### Commit Message Convention
