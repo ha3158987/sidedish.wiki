@@ -8,7 +8,9 @@
 ----
 ### Branch 
 발행한 Issue번호를 기준으로 브랜치를 생성한다.<br> 
-ex. Issue번호: `#1`, Branch명: `team19/1`
+ex. <br>
+Issue번호: `#1`<br>
+Branch명: `team19/1`<br>
 
 
 ----
