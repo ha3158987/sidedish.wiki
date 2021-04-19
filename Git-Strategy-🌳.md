@@ -19,8 +19,8 @@ Branch명: `team19/1`<br>
 
 -----
 ### Commit Message Convention
-> [이슈번호] Commit타입: :이모지: 본문 <br>
-> ex. [#1] feat: :sparkles: 사이드바 스켈레톤 코드 구현
+[이슈번호] Commit타입: :이모지: 본문 <br>
+ex. <br>`[#1] feat: :sparkles: 사이드바 스켈레톤 코드 구현`
 
 |Commit 종류|이모지|Commit 타입|
 |-----------|--------------|----------|
