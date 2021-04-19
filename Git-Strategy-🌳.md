@@ -1,12 +1,21 @@
 ### Issue 
+구현하고자 하는 기능 단위로 issue를 발행한다. 
+
+----
+### Milestone 
 
 
+----
 ### Branch 
+발행한 Issue번호를 기준으로 브랜치를 생성한다.<br> 
+ex. Issue번호: `#1`, Branch명: `DJ/1`
 
 
+----
 ### Pull Request
 
 
+-----
 ### Commit Message Convention
 |Commit 종류|이모지|Commit 타입|
 |-----------|--------------|----------|
