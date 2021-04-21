@@ -29,6 +29,8 @@ ex. <br>`[#1] feat: :sparkles: 사이드바 스켈레톤 코드 구현`
 |Bug Fix    |🐛`:bug:`     |bug:|
 |Refactor Code|🔨 `:hammer:`|refactor:|
 |Documentation|📚 `:books:`|docs:|
+|Styling UI| 🎨`:art:`|style:|
+
 
 
 
